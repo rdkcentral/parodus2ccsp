@@ -213,6 +213,8 @@ const char * notifyparameters[]={
 "Device.X_COMCAST-COM_GRE.Tunnel.1.Interface.1.LocalInterfaces",
 "Device.X_COMCAST-COM_GRE.Tunnel.1.Interface.2.VLANID",
 "Device.X_COMCAST-COM_GRE.Tunnel.1.Interface.2.LocalInterfaces",
+"Device.WiFi.Repurposed2GVap.Enable",
+"Device.WiFi.Repurposed2GVap.Status",
 #endif
 #if defined(_HUB4_PRODUCT_REQ_) || defined(_SCER11BEL_PRODUCT_REQ_)
 "Device.NAT.X_CISCO_COM_PortTriggers.Enable",
