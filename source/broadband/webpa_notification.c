@@ -253,6 +253,11 @@ const char * notifyparameters[]={
 "Device.WiFi.Radio.10200.OperatingFrequencyBand",
 "Device.WiFi.Radio.10200.OperatingChannelBandwidth",
 #endif
+#if !defined (RESOURCE_OPTIMIZATION)
+"Device.IP.Diagnostics.DownloadDiagnostics.DiagnosticsState",
+"Device.IP.Diagnostics.UploadDiagnostics.DiagnosticsState",
+"Device.IP.Diagnostics.UDPEchoDiagnostics.DiagnosticsState",
+#endif
 /* Always keep AdvancedSecurity parameters as the last parameters in notify list as these have to be removed if cujo/fp is not enabled. */
 #ifndef MODEM_ONLY_SUPPORT
 "Device.DeviceInfo.X_RDKCENTRAL-COM_AdvancedSecurity.SafeBrowsing.Enable",
